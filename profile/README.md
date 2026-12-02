@@ -1,4 +1,6 @@
-﻿# Lark & Lever — Small tools. Real leverage.
+﻿<p align="center"><img src="https://larkandlever.github.io/assets/social-banner-1500x500.png" alt="Lark & Lever — Small tools. Real leverage." width="100%"></p>
+
+# Lark & Lever — Small tools. Real leverage.
 
 Focused, privacy-first utilities for software engineers, technical writers, and indie builders. Everything runs locally with zero telemetry and zero mandatory accounts.
 
