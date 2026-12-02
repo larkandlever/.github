@@ -7,6 +7,7 @@ Focused, privacy-first utilities for software engineers, technical writers, and 
 - **Website:** https://larkandlever.github.io/
 - **Guides & Workflows:** https://dev.to/larkandlever
 - **Store (Gumroad):** https://larkandlever.gumroad.com/
+- **YouTube Demos & Shorts:** https://www.youtube.com/channel/UC7zYgVIND8gUHCo8tthsvTg
 
 ## Products & Free Browser Utilities
 
