@@ -1,4 +1,4 @@
-﻿<p align="center"><img src="https://larkandlever.github.io/assets/social-banner-1500x500.png" alt="Lark & Lever — Small tools. Real leverage." width="100%"></p>
+﻿<p align="center"><img src="https://larkandlever.github.io/assets/social-banner-1500x500.png?v=logo13" alt="Lark & Lever — Small tools. Real leverage." width="100%"></p>
 
 # Lark & Lever — Small tools. Real leverage.
 
